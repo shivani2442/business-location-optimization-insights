@@ -1,0 +1,51 @@
+.location-cards {
+    max-width: 28rem;
+    min-width: 24rem;
+    box-shadow: rgba(135, 157, 177, 0.2) 0px 0px 24px;
+
+    max-height: 40rem;
+    /* height: 40rem; */
+}
+
+.location-cards-max {
+    max-width: 56rem;
+    width: 56rem;
+}
+
+@media(max-width: 776px) {
+    .location-cards {
+        /* height: 80rem; */
+        max-height: 80rem;
+    }
+}
+
+.review-analysis_tooltip {
+    cursor: pointer;
+}
+
+.review-analysis_tooltip .tooltiptext {
+    visibility: hidden;
+    width: 15rem;
+    background-color: rgba(80, 80, 80, 0.8);
+    color: #fff;
+    text-align: center;
+    border-radius: 6px;
+    margin-left: 1.5rem;
+    position: absolute;
+    z-index: 1;
+}
+
+.review-analysis_tooltip:hover .tooltiptext {
+    visibility: visible;
+}
+
+.review-analysis_tooltip .tooltiptext::after {
+    content: " ";
+    position: absolute;
+    top: 50%;
+    right: 100%;
+    margin-top: -5px;
+    border-width: 5px;
+    border-style: solid;
+    border-color: transparent rgb(80, 80, 80, 0.8) transparent transparent;
+}

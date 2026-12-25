@@ -1,0 +1,98 @@
+/* .features {
+    background-color: var(--clr-application-main2);
+    padding: 6rem 1rem;
+    color: white;
+}
+
+.feat1 {
+    padding-bottom: 10rem;
+}
+
+.fontawe-wrapper {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    color: var(--clr-application-main);
+    transform: translate(-130%, -130%);
+}
+
+.color-applMain {
+    color: var(--clr-application-main);
+}
+
+.color-applMain2 {
+    color: var(--clr-application-main2);
+}
+
+.dotted-left-border {
+    border-left: 2px dotted rgb(159, 159, 159);
+}
+
+.feat-numbers {
+    border-radius: 50% ;
+    background-color: var(--clr-application-main);
+    padding: 5px 13px;
+    color: white;
+    padding: auto;
+
+    margin-left: -17px;
+}
+
+.paddingx-5rem {
+    padding: 0 5rem;
+}
+
+.view-btn {
+    background-color: white !important;
+    color: var(--clr-application-main2) !important;
+} */
+
+
+#home {
+    position: relative;
+    width: 100%;
+    height: 35rem;
+    overflow: hidden;
+}
+
+.home__bg {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    background: url('./../resources/images/home_maps.jpg') center/cover;
+}
+
+.dark__overlay::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(180deg, rgba(151, 71, 255, 0.82) -7.13%, rgba(0, 0, 0, 0.82) 40.25%);
+
+    z-index: 1;
+}
+
+.home__content {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 2;
+    color: white;
+    text-align: center;
+}
+
+.home__start-btn {
+    color: white;
+    background-color: rgba(0, 0, 0, 0.9);
+    padding: 1rem 1.2rem;
+    border-radius: 20px;
+    border: 3px solid #5A2FC6;
+}
+
+.home__start-btn:hover {
+    background-color: white;
+    color: rgb(0, 0, 0, 0.9);
+}
