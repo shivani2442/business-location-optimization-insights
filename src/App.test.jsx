@@ -1,3 +1,5 @@
+// Keep the browser SDK boundary isolated from Node-only transport dependencies.
+jest.mock('firebase/auth', () => ({ getAuth: jest.fn(), sendPasswordResetEmail: jest.fn() }));
 import { render, screen, fireEvent } from '@testing-library/react';
 import { Provider } from 'react-redux';
 import { MemoryRouter } from 'react-router-dom';
